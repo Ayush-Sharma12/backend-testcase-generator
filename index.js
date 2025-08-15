@@ -44,7 +44,7 @@ const PORT = process.env.PORT || 5000;
 
 
 app.get("/auth/github", (req, res) => {
-  const redirectUri = `https://github.com/login/oauth/authorize?client_id=${CLIENT_ID}&redirect_uri="https://frontend-testcase-generator-aat7.vercel.app/auth/callback&scope=repo,user`;
+  const redirectUri = `https://github.com/login/oauth/authorize?client_id=${CLIENT_ID}&redirect_uri=https://frontend-testcase-generator-aat7.vercel.app/auth/callback&scope=repo,user`;
   res.redirect(redirectUri);
 });
 
